@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**jocelynflores-hash/jocelynflores-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mewael Hagos 👋
 
-Here are some ideas to get you started:
+Software Engineering Student | Aspiring Cybersecurity Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student interested in software development, cybersecurity, and building practical solutions through technology.
+
+## 🛠️ Technical Skills
+
+- Programming: C++, JavaScript
+- Web Development: HTML, CSS, React
+- Backend: Node.js, Express
+- Database: PostgreSQL
+
+## 🏆 Certifications
+
+### freeCodeCamp
+- Responsive Web Design
+- JavaScript Algorithms and Data Structures
+
+## 📚 Currently Learning
+
+- Backend Development
+- Data Structures and Algorithms
+- Cybersecurity
+
+## 🔗 Connect with Me
+
+- GitHub: https://github.com/jocelynflores-hash
